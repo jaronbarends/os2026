@@ -8,11 +8,23 @@ import {
 } from "react-router";
 
 import type { Route } from "./+types/root";
-import globalStyles from "./global.css?url";
+import globalStyles from "./globals/global.css?url";
 
 export const links: Route.LinksFunction = () => [
+  { rel: "preconnect", href: "https://fonts.googleapis.com" },
+  {
+    rel: "preconnect",
+    href: "https://fonts.gstatic.com",
+    crossOrigin: "anonymous",
+  },
+  {
+    rel: "stylesheet",
+    href: "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap",
+  },
   { rel: "stylesheet", href: globalStyles },
 ];
+
+import styles from './root.module.css'
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -22,9 +34,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Meta />
         <Links />
+
       </head>
       <body>
-        {children}
+        <main className={styles.main}>
+          {children}
+        </main>
         <ScrollRestoration />
         <Scripts />
       </body>

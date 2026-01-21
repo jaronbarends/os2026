@@ -1,0 +1,19 @@
+:root {
+  --color-green-100: #001719;
+  --color-green-200: #00313D;
+  --color-green-400: #01647c;
+  --color-green-500: #028d7d;
+  --color-green-600: #037580;
+
+  --color-grey-500: #525252;
+
+  --bg-color-green-500: #99b1c1;
+  --bg-color-green-700: #d4e5e7;
+  --bg-color-green-900: #e9eef2;
+
+  --bg-gradient-green: linear-gradient(90deg, rgb(1, 74, 92) 0%, rgb(34, 165, 171) 100%);
+
+  --color-white: white;
+
+  --color-heading-default: var(--color-green-200);
+}

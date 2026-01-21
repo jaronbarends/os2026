@@ -16,6 +16,8 @@ import SkiMountaineeringIcon from '~/images/icons/ski-mountaineering.svg?react';
 import SnowboardIcon from '~/images/icons/snowboard.svg?react';
 import SpeedSkatingIcon from '~/images/icons/speed-skating.svg?react';
 
+import styles from './SportIcon.module.css'
+
 type IconComponent = React.FC<React.SVGProps<SVGSVGElement>>;
 
 export default function SportIcon({ sport }: { sport: string }) {
@@ -24,7 +26,11 @@ export default function SportIcon({ sport }: { sport: string }) {
     return null;
   }
 
-  return <Icon />
+  return (
+    <div className={styles.component}>
+      <Icon />
+    </div>
+  )
 }
 
 function getIconBySport(sport: string) {

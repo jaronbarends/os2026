@@ -1,1 +1,43 @@
 .component {}
+
+.day {
+
+}
+
+.eventsList {
+  display: flex;
+  flex-direction: column;
+  /* gap: var(--size-8); */
+}
+
+.eventComponent {
+  display: grid;
+  grid-template-columns: 4rem 1fr 2rem;
+  gap: var(--size-8);
+  padding: var(--size-8);
+  /* background-color: var(--bg-color-green-900); */
+}
+
+.eventContent {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  font-size: var(--font-size-14);
+  /* grid-template-columns:  */
+}
+
+.eventHeading {
+  font-size: var(--font-size-20);
+  font-size: var(--font-size-18);
+}
+
+.eventTitle {
+  margin-right: var(--size-8);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-green-400);
+}
+
+.gender {
+  /* font-weight: var(--font-weight) */
+  display: inline-block;
+  color: var(--color-grey-500);
+}
