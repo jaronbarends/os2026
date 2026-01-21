@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  
+  # Stel de basis in op de submap waar de app leeft
+  RewriteBase /play/os2026/
+
+  # Als het gevraagde bestand een echt bestand is (-f) of een map (-d), serveer het direct
+  # Dit is nodig voor je JS, CSS en afbeeldingen
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+
+  # Voor alle andere verzoeken: stuur alles naar index.html
+  # De React Router aan de client-side leest vervolgens de URL en toont de juiste component
+  RewriteRule . /play/os2026/index.html [L]
+</IfModule>
