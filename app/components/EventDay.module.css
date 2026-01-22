@@ -1,5 +1,10 @@
 .component {}
 
+
+.singleEventComponent:nth-child(n + 2) {
+  border-top: 1px solid var(--color-green-400);
+}
+
 .dayHeading {
   display: flex;
   gap: var(--size-4);

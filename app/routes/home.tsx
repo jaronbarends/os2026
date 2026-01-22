@@ -44,19 +44,11 @@ export default function Home() {
   const eventsToShow = events.filter(event => sportsToShow.includes(event.sport));
   const eventDays = getEventDays(eventsToShow);
 
-
   return (
     <div>
       <SportsSelector />
       <ol>
-        {eventDays.map((eventDay, idx) => <EventDay key={idx} {...{ eventDay }} />)}
-        {/* {sports.map((sport) => (
-            <li key={sport.id}>
-              <Link to={`/sport/${sport.id}`}>
-                Bekijk {sport.name}
-              </Link>
-            </li>
-          ))} */}
+        {eventDays.map((eventDay, idx) => <EventDay key={idx} isSingleSport={sportsToShow.length === 1} {...{ eventDay }} />)}
       </ol>
     </div>
   );

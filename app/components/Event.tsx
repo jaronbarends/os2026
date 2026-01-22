@@ -5,10 +5,22 @@ import { Link } from "react-router";
 
 import styles from './Event.module.css'
 
-export default function Event({ event }: { event: EventData }) {
+export default function Event({ event, isSingleSport }: { event: EventData, isSingleSport: boolean }) {
+  const day = new Date(event.startTimestamp);
+  const [dayNumber, weekday] = formatDate(day);
+
   return (
     <li className={styles.component}>
-      <SportIcon sport={event.sport} />
+
+      {isSingleSport && (
+        <span className={styles.day}>
+          <span className={styles.weekday}>{weekday}</span>
+          <span className={styles.dayNumber}>{dayNumber}</span>
+        </span>
+      )}
+      {!isSingleSport && (
+        <SportIcon sport={event.sport} />
+      )}
       <div className={styles.content}>
         <div className={styles.timeAndSport}>
           <span className={styles.time}>
@@ -32,6 +44,18 @@ export default function Event({ event }: { event: EventData }) {
       <div className={styles.medalInfo}>
         {event.isMedalEvent && <MedalIcon />}
       </div>
-    </li>
+    </li >
   )
 }
+
+function formatDate(date: Date): string[] {
+  const formatter = new Intl.DateTimeFormat('en-US', {
+    weekday: 'short',
+    day: '2-digit'
+  });
+  const formattedDate = formatter
+    .format(date)
+    .replace(',', '')
+    .split(' ')
+  return formattedDate;
+};

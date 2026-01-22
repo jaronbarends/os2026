@@ -3,11 +3,11 @@
   grid-template-columns: 3rem 1fr 2rem;
   gap: var(--size-16);
   padding: var(--size-8);
-  /* padding-left: var(--size-16); */
-  /* background-color: var(--color-green-900); */
+  --day-visibility: visible;
 
   &:nth-child(n + 2) {
     border-top: 1px solid var(--color-green-800);
+    --day-visibility: hidden;
   }
 }
 
@@ -15,13 +15,24 @@
   display: grid;
   grid-template-rows: auto 1fr;
   font-size: var(--font-size-14);
-  /* grid-template-columns:  */
 }
 
 .timeAndSport {
   display: flex;
   gap: var(--size-4);
-  /* justify-content: space-between; */
+}
+
+.day {
+  visibility: var(--day-visibility);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: start;
+  background: var(--color-green-400);
+  padding: var(--size-4);
+  border-radius: var(--size-4);
+  color: var(--color-white);
+  line-height: 1.25;
 }
 
 .time {
