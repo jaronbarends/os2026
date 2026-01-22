@@ -1,9 +1,12 @@
 export type Event = {
   day: string;
+  dayTimestamp: string;
   startHour: string;
   startMinute: string;
+  startTimestamp: string;
   endHour: string;
   endMinute: string;
+  endTimestamp: string;
   sport: string;
   title: string;
   details: string;
@@ -13,6 +16,7 @@ export type Event = {
 
 export type EventDay = {
   day: string;
+  dayTimestamp: string;
   events: Event[];
 };
 
@@ -27,7 +31,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-03T23:00:00.000Z",
+    "startTimestamp": "2026-02-04T18:05:00.000Z",
+    "endTimestamp": "2026-02-04T20:05:00.000Z"
   },
   {
     "day": "5",
@@ -39,7 +46,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-04T23:00:00.000Z",
+    "startTimestamp": "2026-02-05T09:05:00.000Z",
+    "endTimestamp": "2026-02-05T11:05:00.000Z"
   },
   {
     "day": "5",
@@ -51,7 +61,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-04T23:00:00.000Z",
+    "startTimestamp": "2026-02-05T11:10:00.000Z",
+    "endTimestamp": "2026-02-05T13:40:00.000Z"
   },
   {
     "day": "5",
@@ -63,7 +76,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-04T23:00:00.000Z",
+    "startTimestamp": "2026-02-05T13:35:00.000Z",
+    "endTimestamp": "2026-02-05T15:35:00.000Z"
   },
   {
     "day": "5",
@@ -75,7 +91,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-04T23:00:00.000Z",
+    "startTimestamp": "2026-02-05T13:40:00.000Z",
+    "endTimestamp": "2026-02-05T16:10:00.000Z"
   },
   {
     "day": "5",
@@ -87,7 +106,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-04T23:00:00.000Z",
+    "startTimestamp": "2026-02-05T15:40:00.000Z",
+    "endTimestamp": "2026-02-05T18:10:00.000Z"
   },
   {
     "day": "5",
@@ -99,7 +121,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-04T23:00:00.000Z",
+    "startTimestamp": "2026-02-05T18:05:00.000Z",
+    "endTimestamp": "2026-02-05T20:05:00.000Z"
   },
   {
     "day": "5",
@@ -111,7 +136,10 @@ export const events = [
     "title": "Snowboard big air qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-04T23:00:00.000Z",
+    "startTimestamp": "2026-02-05T18:30:00.000Z",
+    "endTimestamp": "2026-02-05T20:45:00.000Z"
   },
   {
     "day": "5",
@@ -123,7 +151,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-04T23:00:00.000Z",
+    "startTimestamp": "2026-02-05T20:10:00.000Z",
+    "endTimestamp": "2026-02-05T22:40:00.000Z"
   },
   {
     "day": "6",
@@ -135,7 +166,10 @@ export const events = [
     "title": "Team event",
     "details": "Ice dance rhythm dance, pairs short program, women's singles short program",
     "gender": "Team",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-05T23:00:00.000Z",
+    "startTimestamp": "2026-02-06T08:55:00.000Z",
+    "endTimestamp": "2026-02-06T13:55:00.000Z"
   },
   {
     "day": "6",
@@ -147,7 +181,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-05T23:00:00.000Z",
+    "startTimestamp": "2026-02-06T09:05:00.000Z",
+    "endTimestamp": "2026-02-06T11:05:00.000Z"
   },
   {
     "day": "6",
@@ -159,7 +196,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-05T23:00:00.000Z",
+    "startTimestamp": "2026-02-06T11:10:00.000Z",
+    "endTimestamp": "2026-02-06T13:40:00.000Z"
   },
   {
     "day": "6",
@@ -171,7 +211,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-05T23:00:00.000Z",
+    "startTimestamp": "2026-02-06T13:35:00.000Z",
+    "endTimestamp": "2026-02-06T15:35:00.000Z"
   },
   {
     "day": "6",
@@ -183,7 +226,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-05T23:00:00.000Z",
+    "startTimestamp": "2026-02-06T13:40:00.000Z",
+    "endTimestamp": "2026-02-06T16:10:00.000Z"
   },
   {
     "day": "6",
@@ -195,7 +241,10 @@ export const events = [
     "title": "",
     "details": "",
     "gender": "",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-05T23:00:00.000Z",
+    "startTimestamp": "2026-02-06T19:00:00.000Z",
+    "endTimestamp": "2026-02-06T22:00:00.000Z"
   },
   {
     "day": "7",
@@ -207,7 +256,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T09:05:00.000Z",
+    "endTimestamp": "2026-02-07T11:05:00.000Z"
   },
   {
     "day": "7",
@@ -219,7 +271,10 @@ export const events = [
     "title": "Freeski slopestyle qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T09:30:00.000Z",
+    "endTimestamp": "2026-02-07T11:45:00.000Z"
   },
   {
     "day": "7",
@@ -231,7 +286,10 @@ export const events = [
     "title": "Downhill",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T10:30:00.000Z",
+    "endTimestamp": "2026-02-07T12:50:00.000Z"
   },
   {
     "day": "7",
@@ -243,7 +301,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T11:10:00.000Z",
+    "endTimestamp": "2026-02-07T13:40:00.000Z"
   },
   {
     "day": "7",
@@ -255,7 +316,10 @@ export const events = [
     "title": "10km+10km skiathlon",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T12:00:00.000Z",
+    "endTimestamp": "2026-02-07T13:50:00.000Z"
   },
   {
     "day": "7",
@@ -267,7 +331,10 @@ export const events = [
     "title": "Freeski slopestyle qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T13:00:00.000Z",
+    "endTimestamp": "2026-02-07T15:15:00.000Z"
   },
   {
     "day": "7",
@@ -279,7 +346,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T13:35:00.000Z",
+    "endTimestamp": "2026-02-07T15:35:00.000Z"
   },
   {
     "day": "7",
@@ -291,7 +361,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T13:40:00.000Z",
+    "endTimestamp": "2026-02-07T16:10:00.000Z"
   },
   {
     "day": "7",
@@ -303,7 +376,10 @@ export const events = [
     "title": "3000m",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T15:00:00.000Z",
+    "endTimestamp": "2026-02-07T16:50:00.000Z"
   },
   {
     "day": "7",
@@ -315,7 +391,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T15:40:00.000Z",
+    "endTimestamp": "2026-02-07T18:10:00.000Z"
   },
   {
     "day": "7",
@@ -327,7 +406,10 @@ export const events = [
     "title": "Singles runs 1 and 2",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T16:00:00.000Z",
+    "endTimestamp": "2026-02-07T18:20:00.000Z"
   },
   {
     "day": "7",
@@ -339,7 +421,10 @@ export const events = [
     "title": "Normal hill individual",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T17:45:00.000Z",
+    "endTimestamp": "2026-02-07T20:00:00.000Z"
   },
   {
     "day": "7",
@@ -351,7 +436,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T18:05:00.000Z",
+    "endTimestamp": "2026-02-07T20:05:00.000Z"
   },
   {
     "day": "7",
@@ -363,7 +451,10 @@ export const events = [
     "title": "Snowboard big air final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T18:30:00.000Z",
+    "endTimestamp": "2026-02-07T20:05:00.000Z"
   },
   {
     "day": "7",
@@ -375,7 +466,10 @@ export const events = [
     "title": "Team event",
     "details": "Men's singles short program, ice dance free dance",
     "gender": "Team",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T18:45:00.000Z",
+    "endTimestamp": "2026-02-07T21:55:00.000Z"
   },
   {
     "day": "7",
@@ -387,7 +481,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-06T23:00:00.000Z",
+    "startTimestamp": "2026-02-07T20:10:00.000Z",
+    "endTimestamp": "2026-02-07T22:40:00.000Z"
   },
   {
     "day": "8",
@@ -399,7 +496,10 @@ export const events = [
     "title": "Parallel giant slalom qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T08:00:00.000Z",
+    "endTimestamp": "2026-02-08T09:00:00.000Z"
   },
   {
     "day": "8",
@@ -411,7 +511,10 @@ export const events = [
     "title": "Parallel giant slalom qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T09:00:00.000Z",
+    "endTimestamp": "2026-02-08T10:00:00.000Z"
   },
   {
     "day": "8",
@@ -423,7 +526,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T09:05:00.000Z",
+    "endTimestamp": "2026-02-08T11:05:00.000Z"
   },
   {
     "day": "8",
@@ -435,7 +541,10 @@ export const events = [
     "title": "Downhill",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T10:30:00.000Z",
+    "endTimestamp": "2026-02-08T12:50:00.000Z"
   },
   {
     "day": "8",
@@ -447,7 +556,10 @@ export const events = [
     "title": "10km+10km skiathlon",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T11:30:00.000Z",
+    "endTimestamp": "2026-02-08T13:00:00.000Z"
   },
   {
     "day": "8",
@@ -459,7 +571,10 @@ export const events = [
     "title": "Parallel giant slalom final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T12:00:00.000Z",
+    "endTimestamp": "2026-02-08T12:50:00.000Z"
   },
   {
     "day": "8",
@@ -471,7 +586,10 @@ export const events = [
     "title": "Parallel giant slalom final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T12:50:00.000Z",
+    "endTimestamp": "2026-02-08T13:40:00.000Z"
   },
   {
     "day": "8",
@@ -483,7 +601,10 @@ export const events = [
     "title": "Relay 4x6km",
     "details": "",
     "gender": "Mixed",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T13:05:00.000Z",
+    "endTimestamp": "2026-02-08T14:40:00.000Z"
   },
   {
     "day": "8",
@@ -495,7 +616,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T13:35:00.000Z",
+    "endTimestamp": "2026-02-08T15:35:00.000Z"
   },
   {
     "day": "8",
@@ -507,7 +631,10 @@ export const events = [
     "title": "5000m",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T15:00:00.000Z",
+    "endTimestamp": "2026-02-08T17:20:00.000Z"
   },
   {
     "day": "8",
@@ -519,7 +646,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T15:40:00.000Z",
+    "endTimestamp": "2026-02-08T18:10:00.000Z"
   },
   {
     "day": "8",
@@ -531,7 +661,10 @@ export const events = [
     "title": "Singles runs 3 and 4",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T16:00:00.000Z",
+    "endTimestamp": "2026-02-08T18:40:00.000Z"
   },
   {
     "day": "8",
@@ -543,7 +676,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T18:05:00.000Z",
+    "endTimestamp": "2026-02-08T20:05:00.000Z"
   },
   {
     "day": "8",
@@ -555,7 +691,10 @@ export const events = [
     "title": "Snowboard big air qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T18:30:00.000Z",
+    "endTimestamp": "2026-02-08T20:45:00.000Z"
   },
   {
     "day": "8",
@@ -567,7 +706,10 @@ export const events = [
     "title": "Team event",
     "details": "Pairs free skating, women's singles free skating, men's singles free skating",
     "gender": "Team",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T18:30:00.000Z",
+    "endTimestamp": "2026-02-08T22:05:00.000Z"
   },
   {
     "day": "8",
@@ -579,7 +721,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-07T23:00:00.000Z",
+    "startTimestamp": "2026-02-08T20:10:00.000Z",
+    "endTimestamp": "2026-02-08T22:40:00.000Z"
   },
   {
     "day": "9",
@@ -591,7 +736,10 @@ export const events = [
     "title": "Round robin",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T09:05:00.000Z",
+    "endTimestamp": "2026-02-09T11:05:00.000Z"
   },
   {
     "day": "9",
@@ -603,7 +751,10 @@ export const events = [
     "title": "Team combined",
     "details": "Downhill",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T09:30:00.000Z",
+    "endTimestamp": "2026-02-09T11:15:00.000Z"
   },
   {
     "day": "9",
@@ -615,7 +766,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T11:10:00.000Z",
+    "endTimestamp": "2026-02-09T13:40:00.000Z"
   },
   {
     "day": "9",
@@ -627,7 +781,10 @@ export const events = [
     "title": "Freeski slopestyle final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T11:30:00.000Z",
+    "endTimestamp": "2026-02-09T13:20:00.000Z"
   },
   {
     "day": "9",
@@ -639,7 +796,10 @@ export const events = [
     "title": "Team combined",
     "details": "Slalom",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T13:00:00.000Z",
+    "endTimestamp": "2026-02-09T14:20:00.000Z"
   },
   {
     "day": "9",
@@ -651,7 +811,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T15:40:00.000Z",
+    "endTimestamp": "2026-02-09T18:10:00.000Z"
   },
   {
     "day": "9",
@@ -663,7 +826,10 @@ export const events = [
     "title": "Singles runs 1 and 2",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T16:00:00.000Z",
+    "endTimestamp": "2026-02-09T18:20:00.000Z"
   },
   {
     "day": "9",
@@ -675,7 +841,10 @@ export const events = [
     "title": "1000m",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T16:30:00.000Z",
+    "endTimestamp": "2026-02-09T18:05:00.000Z"
   },
   {
     "day": "9",
@@ -687,7 +856,10 @@ export const events = [
     "title": "Semi-finals",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T17:05:00.000Z",
+    "endTimestamp": "2026-02-09T19:05:00.000Z"
   },
   {
     "day": "9",
@@ -699,7 +871,10 @@ export const events = [
     "title": "Normal hill individual",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T18:00:00.000Z",
+    "endTimestamp": "2026-02-09T20:15:00.000Z"
   },
   {
     "day": "9",
@@ -711,7 +886,10 @@ export const events = [
     "title": "Ice dance rhythm dance",
     "details": "",
     "gender": "",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T18:20:00.000Z",
+    "endTimestamp": "2026-02-09T21:55:00.000Z"
   },
   {
     "day": "9",
@@ -723,7 +901,10 @@ export const events = [
     "title": "Snowboard big air final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T18:30:00.000Z",
+    "endTimestamp": "2026-02-09T20:05:00.000Z"
   },
   {
     "day": "9",
@@ -735,7 +916,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T19:10:00.000Z",
+    "endTimestamp": "2026-02-09T21:40:00.000Z"
   },
   {
     "day": "9",
@@ -747,7 +931,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-08T23:00:00.000Z",
+    "startTimestamp": "2026-02-09T20:10:00.000Z",
+    "endTimestamp": "2026-02-09T22:40:00.000Z"
   },
   {
     "day": "10",
@@ -759,7 +946,10 @@ export const events = [
     "title": "Sprint classic qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T08:15:00.000Z",
+    "endTimestamp": "2026-02-10T09:00:00.000Z"
   },
   {
     "day": "10",
@@ -771,7 +961,10 @@ export const events = [
     "title": "Sprint classic qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T09:00:00.000Z",
+    "endTimestamp": "2026-02-10T09:45:00.000Z"
   },
   {
     "day": "10",
@@ -783,7 +976,10 @@ export const events = [
     "title": "Team combined",
     "details": "Downhill",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T09:30:00.000Z",
+    "endTimestamp": "2026-02-10T11:15:00.000Z"
   },
   {
     "day": "10",
@@ -795,7 +991,10 @@ export const events = [
     "title": "500m qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T09:30:00.000Z",
+    "endTimestamp": "2026-02-10T12:15:00.000Z"
   },
   {
     "day": "10",
@@ -807,7 +1006,10 @@ export const events = [
     "title": "1000m qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T09:30:00.000Z",
+    "endTimestamp": "2026-02-10T12:15:00.000Z"
   },
   {
     "day": "10",
@@ -819,7 +1021,10 @@ export const events = [
     "title": "Team relay quarter-finals, semi-finals, finals",
     "details": "",
     "gender": "Mixed",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T09:30:00.000Z",
+    "endTimestamp": "2026-02-10T12:15:00.000Z"
   },
   {
     "day": "10",
@@ -831,7 +1036,10 @@ export const events = [
     "title": "Moguls qualification first round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T10:15:00.000Z",
+    "endTimestamp": "2026-02-10T11:15:00.000Z"
   },
   {
     "day": "10",
@@ -843,7 +1051,10 @@ export const events = [
     "title": "Sprint classic finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T10:45:00.000Z",
+    "endTimestamp": "2026-02-10T11:45:00.000Z"
   },
   {
     "day": "10",
@@ -855,7 +1066,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T11:10:00.000Z",
+    "endTimestamp": "2026-02-10T13:40:00.000Z"
   },
   {
     "day": "10",
@@ -867,7 +1081,10 @@ export const events = [
     "title": "Freeski slopestyle final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T11:30:00.000Z",
+    "endTimestamp": "2026-02-10T13:20:00.000Z"
   },
   {
     "day": "10",
@@ -879,7 +1096,10 @@ export const events = [
     "title": "Sprint classic finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T11:45:00.000Z",
+    "endTimestamp": "2026-02-10T12:50:00.000Z"
   },
   {
     "day": "10",
@@ -891,7 +1111,10 @@ export const events = [
     "title": "20km individual",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T12:30:00.000Z",
+    "endTimestamp": "2026-02-10T14:30:00.000Z"
   },
   {
     "day": "10",
@@ -903,7 +1126,10 @@ export const events = [
     "title": "Team combined",
     "details": "Slalom",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T13:00:00.000Z",
+    "endTimestamp": "2026-02-10T14:20:00.000Z"
   },
   {
     "day": "10",
@@ -915,7 +1141,10 @@ export const events = [
     "title": "Bronze medal match",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T13:05:00.000Z",
+    "endTimestamp": "2026-02-10T15:05:00.000Z"
   },
   {
     "day": "10",
@@ -927,7 +1156,10 @@ export const events = [
     "title": "Moguls qualification first round",
     "details": "Depending on light situation",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T13:15:00.000Z",
+    "endTimestamp": "2026-02-10T14:15:00.000Z"
   },
   {
     "day": "10",
@@ -939,7 +1171,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T15:40:00.000Z",
+    "endTimestamp": "2026-02-10T18:10:00.000Z"
   },
   {
     "day": "10",
@@ -951,7 +1186,10 @@ export const events = [
     "title": "Singles runs 3 and 4",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T16:00:00.000Z",
+    "endTimestamp": "2026-02-10T18:50:00.000Z"
   },
   {
     "day": "10",
@@ -963,7 +1201,10 @@ export const events = [
     "title": "Gold medal match",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T17:05:00.000Z",
+    "endTimestamp": "2026-02-10T19:25:00.000Z"
   },
   {
     "day": "10",
@@ -975,7 +1216,10 @@ export const events = [
     "title": "Singles short program",
     "details": "",
     "gender": "Mixed double",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T17:30:00.000Z",
+    "endTimestamp": "2026-02-10T21:45:00.000Z"
   },
   {
     "day": "10",
@@ -987,7 +1231,10 @@ export const events = [
     "title": "Team",
     "details": "",
     "gender": "Mixed",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T17:45:00.000Z",
+    "endTimestamp": "2026-02-10T20:10:00.000Z"
   },
   {
     "day": "10",
@@ -999,7 +1246,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T19:10:00.000Z",
+    "endTimestamp": "2026-02-10T21:40:00.000Z"
   },
   {
     "day": "10",
@@ -1011,7 +1261,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-09T23:00:00.000Z",
+    "startTimestamp": "2026-02-10T20:10:00.000Z",
+    "endTimestamp": "2026-02-10T22:40:00.000Z"
   },
   {
     "day": "11",
@@ -1023,7 +1276,10 @@ export const events = [
     "title": "Individual Gundersen normal hill ski jumping",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T09:00:00.000Z",
+    "endTimestamp": "2026-02-11T09:45:00.000Z"
   },
   {
     "day": "11",
@@ -1035,7 +1291,10 @@ export const events = [
     "title": "Snowboard halfpipe qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T09:30:00.000Z",
+    "endTimestamp": "2026-02-11T11:30:00.000Z"
   },
   {
     "day": "11",
@@ -1047,7 +1306,10 @@ export const events = [
     "title": "Moguls qualification second round",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T10:00:00.000Z",
+    "endTimestamp": "2026-02-11T10:45:00.000Z"
   },
   {
     "day": "11",
@@ -1059,7 +1321,10 @@ export const events = [
     "title": "Super-G",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T10:30:00.000Z",
+    "endTimestamp": "2026-02-11T12:50:00.000Z"
   },
   {
     "day": "11",
@@ -1071,7 +1336,10 @@ export const events = [
     "title": "Individual Gundersen normal hill 10km",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T12:45:00.000Z",
+    "endTimestamp": "2026-02-11T13:35:00.000Z"
   },
   {
     "day": "11",
@@ -1083,7 +1351,10 @@ export const events = [
     "title": "Moguls final",
     "details": "Depending on light situation",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T13:15:00.000Z",
+    "endTimestamp": "2026-02-11T14:35:00.000Z"
   },
   {
     "day": "11",
@@ -1095,7 +1366,10 @@ export const events = [
     "title": "15km individual",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T13:15:00.000Z",
+    "endTimestamp": "2026-02-11T15:10:00.000Z"
   },
   {
     "day": "11",
@@ -1107,7 +1381,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T15:40:00.000Z",
+    "endTimestamp": "2026-02-11T18:10:00.000Z"
   },
   {
     "day": "11",
@@ -1119,7 +1396,10 @@ export const events = [
     "title": "Doubles runs 1 and 2",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T16:30:00.000Z",
+    "endTimestamp": "2026-02-11T18:00:00.000Z"
   },
   {
     "day": "11",
@@ -1131,7 +1411,10 @@ export const events = [
     "title": "1000m",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T17:30:00.000Z",
+    "endTimestamp": "2026-02-11T19:00:00.000Z"
   },
   {
     "day": "11",
@@ -1143,7 +1426,10 @@ export const events = [
     "title": "Doubles runs 1 and 2",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T18:00:00.000Z",
+    "endTimestamp": "2026-02-11T19:40:00.000Z"
   },
   {
     "day": "11",
@@ -1155,7 +1441,10 @@ export const events = [
     "title": "Round robin 1",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T18:05:00.000Z",
+    "endTimestamp": "2026-02-11T21:05:00.000Z"
   },
   {
     "day": "11",
@@ -1167,7 +1456,10 @@ export const events = [
     "title": "Snowboard halfpipe qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T18:30:00.000Z",
+    "endTimestamp": "2026-02-11T20:30:00.000Z"
   },
   {
     "day": "11",
@@ -1179,7 +1471,10 @@ export const events = [
     "title": "Ice dance free dance",
     "details": "",
     "gender": "",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T18:30:00.000Z",
+    "endTimestamp": "2026-02-11T22:15:00.000Z"
   },
   {
     "day": "11",
@@ -1191,7 +1486,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-10T23:00:00.000Z",
+    "startTimestamp": "2026-02-11T20:10:00.000Z",
+    "endTimestamp": "2026-02-11T22:40:00.000Z"
   },
   {
     "day": "12",
@@ -1203,7 +1501,10 @@ export const events = [
     "title": "Round robin 1",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T08:05:00.000Z",
+    "endTimestamp": "2026-02-12T11:05:00.000Z"
   },
   {
     "day": "12",
@@ -1215,7 +1516,10 @@ export const events = [
     "title": "Heats 1 and 2",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T08:30:00.000Z",
+    "endTimestamp": "2026-02-12T11:00:00.000Z"
   },
   {
     "day": "12",
@@ -1227,7 +1531,10 @@ export const events = [
     "title": "Moguls qualification second round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T09:00:00.000Z",
+    "endTimestamp": "2026-02-12T09:45:00.000Z"
   },
   {
     "day": "12",
@@ -1239,7 +1546,10 @@ export const events = [
     "title": "Snowboard cross qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T09:00:00.000Z",
+    "endTimestamp": "2026-02-12T10:30:00.000Z"
   },
   {
     "day": "12",
@@ -1251,7 +1561,10 @@ export const events = [
     "title": "Super-G",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T10:30:00.000Z",
+    "endTimestamp": "2026-02-12T12:50:00.000Z"
   },
   {
     "day": "12",
@@ -1263,7 +1576,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T11:10:00.000Z",
+    "endTimestamp": "2026-02-12T13:40:00.000Z"
   },
   {
     "day": "12",
@@ -1275,7 +1591,10 @@ export const events = [
     "title": "Moguls final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T11:15:00.000Z",
+    "endTimestamp": "2026-02-12T12:35:00.000Z"
   },
   {
     "day": "12",
@@ -1287,7 +1606,10 @@ export const events = [
     "title": "10km interval start free",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T12:00:00.000Z",
+    "endTimestamp": "2026-02-12T13:55:00.000Z"
   },
   {
     "day": "12",
@@ -1299,7 +1621,10 @@ export const events = [
     "title": "Snowboard cross finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T12:45:00.000Z",
+    "endTimestamp": "2026-02-12T14:25:00.000Z"
   },
   {
     "day": "12",
@@ -1311,7 +1636,10 @@ export const events = [
     "title": "Round robin 2",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T13:05:00.000Z",
+    "endTimestamp": "2026-02-12T16:05:00.000Z"
   },
   {
     "day": "12",
@@ -1323,7 +1651,10 @@ export const events = [
     "title": "5000m",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T15:30:00.000Z",
+    "endTimestamp": "2026-02-12T17:15:00.000Z"
   },
   {
     "day": "12",
@@ -1335,7 +1666,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T15:40:00.000Z",
+    "endTimestamp": "2026-02-12T18:10:00.000Z"
   },
   {
     "day": "12",
@@ -1347,7 +1681,10 @@ export const events = [
     "title": "Team relay",
     "details": "",
     "gender": "Team",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T17:30:00.000Z",
+    "endTimestamp": "2026-02-12T18:55:00.000Z"
   },
   {
     "day": "12",
@@ -1359,7 +1696,10 @@ export const events = [
     "title": "Round robin 2",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T18:05:00.000Z",
+    "endTimestamp": "2026-02-12T21:05:00.000Z"
   },
   {
     "day": "12",
@@ -1371,7 +1711,10 @@ export const events = [
     "title": "Snowboard halfpipe final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T18:30:00.000Z",
+    "endTimestamp": "2026-02-12T20:20:00.000Z"
   },
   {
     "day": "12",
@@ -1383,7 +1726,10 @@ export const events = [
     "title": "500m quarter-finals, semi-finals, finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T19:15:00.000Z",
+    "endTimestamp": "2026-02-12T21:20:00.000Z"
   },
   {
     "day": "12",
@@ -1395,7 +1741,10 @@ export const events = [
     "title": "1000m quarter-finals, semi-finals, finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T19:15:00.000Z",
+    "endTimestamp": "2026-02-12T21:20:00.000Z"
   },
   {
     "day": "12",
@@ -1407,7 +1756,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "2 games",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-11T23:00:00.000Z",
+    "startTimestamp": "2026-02-12T20:10:00.000Z",
+    "endTimestamp": "2026-02-12T22:40:00.000Z"
   },
   {
     "day": "13",
@@ -1419,7 +1771,10 @@ export const events = [
     "title": "Round robin 3",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T08:05:00.000Z",
+    "endTimestamp": "2026-02-13T11:05:00.000Z"
   },
   {
     "day": "13",
@@ -1431,7 +1786,10 @@ export const events = [
     "title": "Snowboard cross qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T09:00:00.000Z",
+    "endTimestamp": "2026-02-13T10:30:00.000Z"
   },
   {
     "day": "13",
@@ -1443,7 +1801,10 @@ export const events = [
     "title": "10km interval start free",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T11:00:00.000Z",
+    "endTimestamp": "2026-02-13T12:55:00.000Z"
   },
   {
     "day": "13",
@@ -1455,7 +1816,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "2 games",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T11:10:00.000Z",
+    "endTimestamp": "2026-02-13T13:40:00.000Z"
   },
   {
     "day": "13",
@@ -1467,7 +1831,10 @@ export const events = [
     "title": "Snowboard cross finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T12:30:00.000Z",
+    "endTimestamp": "2026-02-13T14:10:00.000Z"
   },
   {
     "day": "13",
@@ -1479,7 +1846,10 @@ export const events = [
     "title": "10km sprint",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T13:00:00.000Z",
+    "endTimestamp": "2026-02-13T14:40:00.000Z"
   },
   {
     "day": "13",
@@ -1491,7 +1861,10 @@ export const events = [
     "title": "Round robin 3",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T13:05:00.000Z",
+    "endTimestamp": "2026-02-13T16:05:00.000Z"
   },
   {
     "day": "13",
@@ -1503,7 +1876,10 @@ export const events = [
     "title": "10000m",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T15:00:00.000Z",
+    "endTimestamp": "2026-02-13T17:15:00.000Z"
   },
   {
     "day": "13",
@@ -1515,7 +1891,10 @@ export const events = [
     "title": "Heats 1 and 2",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T15:00:00.000Z",
+    "endTimestamp": "2026-02-13T17:40:00.000Z"
   },
   {
     "day": "13",
@@ -1527,7 +1906,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T15:40:00.000Z",
+    "endTimestamp": "2026-02-13T16:55:00.000Z"
   },
   {
     "day": "13",
@@ -1539,7 +1921,10 @@ export const events = [
     "title": "Quarter-final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T16:55:00.000Z",
+    "endTimestamp": "2026-02-13T18:10:00.000Z"
   },
   {
     "day": "13",
@@ -1551,7 +1936,10 @@ export const events = [
     "title": "Singles free skating",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T18:00:00.000Z",
+    "endTimestamp": "2026-02-13T22:15:00.000Z"
   },
   {
     "day": "13",
@@ -1563,7 +1951,10 @@ export const events = [
     "title": "Round robin 4",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T18:05:00.000Z",
+    "endTimestamp": "2026-02-13T21:05:00.000Z"
   },
   {
     "day": "13",
@@ -1575,7 +1966,10 @@ export const events = [
     "title": "Snowboard halfpipe final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T18:30:00.000Z",
+    "endTimestamp": "2026-02-13T20:20:00.000Z"
   },
   {
     "day": "13",
@@ -1587,7 +1981,10 @@ export const events = [
     "title": "Heats 3 and 4",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T18:30:00.000Z",
+    "endTimestamp": "2026-02-13T21:20:00.000Z"
   },
   {
     "day": "13",
@@ -1599,7 +1996,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T20:10:00.000Z",
+    "endTimestamp": "2026-02-13T21:35:00.000Z"
   },
   {
     "day": "13",
@@ -1611,7 +2011,10 @@ export const events = [
     "title": "Quarter-final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-12T23:00:00.000Z",
+    "startTimestamp": "2026-02-13T21:35:00.000Z",
+    "endTimestamp": "2026-02-13T22:40:00.000Z"
   },
   {
     "day": "14",
@@ -1623,7 +2026,10 @@ export const events = [
     "title": "Round robin 4",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T08:05:00.000Z",
+    "endTimestamp": "2026-02-14T11:05:00.000Z"
   },
   {
     "day": "14",
@@ -1635,7 +2041,10 @@ export const events = [
     "title": "Giant slalom run 1",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T09:00:00.000Z",
+    "endTimestamp": "2026-02-14T11:00:00.000Z"
   },
   {
     "day": "14",
@@ -1647,7 +2056,10 @@ export const events = [
     "title": "Dual moguls final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T09:30:00.000Z",
+    "endTimestamp": "2026-02-14T11:05:00.000Z"
   },
   {
     "day": "14",
@@ -1659,7 +2071,10 @@ export const events = [
     "title": "4x7.5km relay",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T11:00:00.000Z",
+    "endTimestamp": "2026-02-14T13:00:00.000Z"
   },
   {
     "day": "14",
@@ -1671,7 +2086,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "2 games",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T11:10:00.000Z",
+    "endTimestamp": "2026-02-14T13:40:00.000Z"
   },
   {
     "day": "14",
@@ -1683,7 +2101,10 @@ export const events = [
     "title": "Giant slalom run 2",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T12:30:00.000Z",
+    "endTimestamp": "2026-02-14T14:20:00.000Z"
   },
   {
     "day": "14",
@@ -1695,7 +2116,10 @@ export const events = [
     "title": "7.5km sprint",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T13:00:00.000Z",
+    "endTimestamp": "2026-02-14T14:35:00.000Z"
   },
   {
     "day": "14",
@@ -1707,7 +2131,10 @@ export const events = [
     "title": "Round robin 5",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T13:05:00.000Z",
+    "endTimestamp": "2026-02-14T16:05:00.000Z"
   },
   {
     "day": "14",
@@ -1719,7 +2146,10 @@ export const events = [
     "title": "Team pursuit qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T15:00:00.000Z",
+    "endTimestamp": "2026-02-14T16:30:00.000Z"
   },
   {
     "day": "14",
@@ -1731,7 +2161,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T15:40:00.000Z",
+    "endTimestamp": "2026-02-14T16:55:00.000Z"
   },
   {
     "day": "14",
@@ -1743,7 +2176,10 @@ export const events = [
     "title": "500m",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T16:30:00.000Z",
+    "endTimestamp": "2026-02-14T17:05:00.000Z"
   },
   {
     "day": "14",
@@ -1755,7 +2191,10 @@ export const events = [
     "title": "Quarter-final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T16:55:00.000Z",
+    "endTimestamp": "2026-02-14T18:10:00.000Z"
   },
   {
     "day": "14",
@@ -1767,7 +2206,10 @@ export const events = [
     "title": "Heats 3 and 4",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T17:00:00.000Z",
+    "endTimestamp": "2026-02-14T19:50:00.000Z"
   },
   {
     "day": "14",
@@ -1779,7 +2221,10 @@ export const events = [
     "title": "Large hill individual",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T17:45:00.000Z",
+    "endTimestamp": "2026-02-14T20:05:00.000Z"
   },
   {
     "day": "14",
@@ -1791,7 +2236,10 @@ export const events = [
     "title": "Round robin 5",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T18:05:00.000Z",
+    "endTimestamp": "2026-02-14T21:05:00.000Z"
   },
   {
     "day": "14",
@@ -1803,7 +2251,10 @@ export const events = [
     "title": "Freeski big air qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T18:30:00.000Z",
+    "endTimestamp": "2026-02-14T20:45:00.000Z"
   },
   {
     "day": "14",
@@ -1815,7 +2266,10 @@ export const events = [
     "title": "1000m qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T19:15:00.000Z",
+    "endTimestamp": "2026-02-14T22:05:00.000Z"
   },
   {
     "day": "14",
@@ -1827,7 +2281,10 @@ export const events = [
     "title": "1500m quarter-finals, semi-finals",
     "details": "",
     "gender": "finals (GM)",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T19:15:00.000Z",
+    "endTimestamp": "2026-02-14T22:05:00.000Z"
   },
   {
     "day": "14",
@@ -1839,7 +2296,10 @@ export const events = [
     "title": "3000m relay semi-finals,Women",
     "details": "",
     "gender": "",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T19:15:00.000Z",
+    "endTimestamp": "2026-02-14T22:05:00.000Z"
   },
   {
     "day": "14",
@@ -1851,7 +2311,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T20:10:00.000Z",
+    "endTimestamp": "2026-02-14T21:35:00.000Z"
   },
   {
     "day": "14",
@@ -1863,7 +2326,10 @@ export const events = [
     "title": "Quarter-final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-13T23:00:00.000Z",
+    "startTimestamp": "2026-02-14T21:35:00.000Z",
+    "endTimestamp": "2026-02-14T22:40:00.000Z"
   },
   {
     "day": "15",
@@ -1875,7 +2341,10 @@ export const events = [
     "title": "Round robin 6",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T08:05:00.000Z",
+    "endTimestamp": "2026-02-15T11:05:00.000Z"
   },
   {
     "day": "15",
@@ -1887,7 +2356,10 @@ export const events = [
     "title": "Giant slalom run 1",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T09:00:00.000Z",
+    "endTimestamp": "2026-02-15T11:00:00.000Z"
   },
   {
     "day": "15",
@@ -1899,7 +2371,10 @@ export const events = [
     "title": "Monobob heats 1 and 2",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T09:00:00.000Z",
+    "endTimestamp": "2026-02-15T11:50:00.000Z"
   },
   {
     "day": "15",
@@ -1911,7 +2386,10 @@ export const events = [
     "title": "Dual moguls final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T09:30:00.000Z",
+    "endTimestamp": "2026-02-15T11:05:00.000Z"
   },
   {
     "day": "15",
@@ -1923,7 +2401,10 @@ export const events = [
     "title": "Team snowboard cross qualification",
     "details": "",
     "gender": "Mixed",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T10:00:00.000Z",
+    "endTimestamp": "2026-02-15T11:30:00.000Z"
   },
   {
     "day": "15",
@@ -1935,7 +2416,10 @@ export const events = [
     "title": "12.5km pursuit",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T10:15:00.000Z",
+    "endTimestamp": "2026-02-15T11:00:00.000Z"
   },
   {
     "day": "15",
@@ -1947,7 +2431,10 @@ export const events = [
     "title": "4x7.5km relay",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T11:00:00.000Z",
+    "endTimestamp": "2026-02-15T13:00:00.000Z"
   },
   {
     "day": "15",
@@ -1959,7 +2446,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T11:10:00.000Z",
+    "endTimestamp": "2026-02-15T13:40:00.000Z"
   },
   {
     "day": "15",
@@ -1971,7 +2461,10 @@ export const events = [
     "title": "Giant slalom run 2",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T12:30:00.000Z",
+    "endTimestamp": "2026-02-15T14:20:00.000Z"
   },
   {
     "day": "15",
@@ -1983,7 +2476,10 @@ export const events = [
     "title": "Team snowboard cross finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T12:45:00.000Z",
+    "endTimestamp": "2026-02-15T14:05:00.000Z"
   },
   {
     "day": "15",
@@ -1995,7 +2491,10 @@ export const events = [
     "title": "Round robin 6",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T13:05:00.000Z",
+    "endTimestamp": "2026-02-15T16:05:00.000Z"
   },
   {
     "day": "15",
@@ -2007,7 +2506,10 @@ export const events = [
     "title": "10km pursuit",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T13:45:00.000Z",
+    "endTimestamp": "2026-02-15T15:00:00.000Z"
   },
   {
     "day": "15",
@@ -2019,7 +2521,10 @@ export const events = [
     "title": "Team pursuit qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T15:00:00.000Z",
+    "endTimestamp": "2026-02-15T16:30:00.000Z"
   },
   {
     "day": "15",
@@ -2031,7 +2536,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T15:40:00.000Z",
+    "endTimestamp": "2026-02-15T18:10:00.000Z"
   },
   {
     "day": "15",
@@ -2043,7 +2551,10 @@ export const events = [
     "title": "500m",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T16:30:00.000Z",
+    "endTimestamp": "2026-02-15T17:05:00.000Z"
   },
   {
     "day": "15",
@@ -2055,7 +2566,10 @@ export const events = [
     "title": "Team",
     "details": "",
     "gender": "Mixed",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T17:00:00.000Z",
+    "endTimestamp": "2026-02-15T19:00:00.000Z"
   },
   {
     "day": "15",
@@ -2067,7 +2581,10 @@ export const events = [
     "title": "Large hill individual",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T17:45:00.000Z",
+    "endTimestamp": "2026-02-15T20:05:00.000Z"
   },
   {
     "day": "15",
@@ -2079,7 +2596,10 @@ export const events = [
     "title": "Round robin 7",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T18:05:00.000Z",
+    "endTimestamp": "2026-02-15T21:05:00.000Z"
   },
   {
     "day": "15",
@@ -2091,7 +2611,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T18:10:00.000Z",
+    "endTimestamp": "2026-02-15T20:40:00.000Z"
   },
   {
     "day": "15",
@@ -2103,7 +2626,10 @@ export const events = [
     "title": "Freeski big air qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T18:30:00.000Z",
+    "endTimestamp": "2026-02-15T20:45:00.000Z"
   },
   {
     "day": "15",
@@ -2115,7 +2641,10 @@ export const events = [
     "title": "Pairs short program",
     "details": "",
     "gender": "",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T18:45:00.000Z",
+    "endTimestamp": "2026-02-15T21:25:00.000Z"
   },
   {
     "day": "15",
@@ -2127,7 +2656,10 @@ export const events = [
     "title": "Preliminary round",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-14T23:00:00.000Z",
+    "startTimestamp": "2026-02-15T20:10:00.000Z",
+    "endTimestamp": "2026-02-15T22:40:00.000Z"
   },
   {
     "day": "16",
@@ -2139,7 +2671,10 @@ export const events = [
     "title": "Round robin 7",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T08:05:00.000Z",
+    "endTimestamp": "2026-02-16T11:05:00.000Z"
   },
   {
     "day": "16",
@@ -2151,7 +2686,10 @@ export const events = [
     "title": "Slalom run 1",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T09:00:00.000Z",
+    "endTimestamp": "2026-02-16T11:00:00.000Z"
   },
   {
     "day": "16",
@@ -2163,7 +2701,10 @@ export const events = [
     "title": "Two-man heats 1 and 2",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T09:00:00.000Z",
+    "endTimestamp": "2026-02-16T12:00:00.000Z"
   },
   {
     "day": "16",
@@ -2175,7 +2716,10 @@ export const events = [
     "title": "Snowboard slopestyle qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T09:30:00.000Z",
+    "endTimestamp": "2026-02-16T11:45:00.000Z"
   },
   {
     "day": "16",
@@ -2187,7 +2731,10 @@ export const events = [
     "title": "500m qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T10:00:00.000Z",
+    "endTimestamp": "2026-02-16T12:15:00.000Z"
   },
   {
     "day": "16",
@@ -2199,7 +2746,10 @@ export const events = [
     "title": "1000m quarter-finals, semi-finals, finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T10:00:00.000Z",
+    "endTimestamp": "2026-02-16T12:15:00.000Z"
   },
   {
     "day": "16",
@@ -2211,7 +2761,10 @@ export const events = [
     "title": "5000m relay semi-finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T10:00:00.000Z",
+    "endTimestamp": "2026-02-16T12:15:00.000Z"
   },
   {
     "day": "16",
@@ -2223,7 +2776,10 @@ export const events = [
     "title": "Slalom run 2",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T12:30:00.000Z",
+    "endTimestamp": "2026-02-16T14:20:00.000Z"
   },
   {
     "day": "16",
@@ -2235,7 +2791,10 @@ export const events = [
     "title": "Snowboard slopestyle qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T13:00:00.000Z",
+    "endTimestamp": "2026-02-16T15:15:00.000Z"
   },
   {
     "day": "16",
@@ -2247,7 +2806,10 @@ export const events = [
     "title": "Round robin 8",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T13:05:00.000Z",
+    "endTimestamp": "2026-02-16T16:05:00.000Z"
   },
   {
     "day": "16",
@@ -2259,7 +2821,10 @@ export const events = [
     "title": "Semi-finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T15:40:00.000Z",
+    "endTimestamp": "2026-02-16T18:10:00.000Z"
   },
   {
     "day": "16",
@@ -2271,7 +2836,10 @@ export const events = [
     "title": "Super team",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T18:00:00.000Z",
+    "endTimestamp": "2026-02-16T20:05:00.000Z"
   },
   {
     "day": "16",
@@ -2283,7 +2851,10 @@ export const events = [
     "title": "Monobob heats 3 and 4",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T18:00:00.000Z",
+    "endTimestamp": "2026-02-16T21:15:00.000Z"
   },
   {
     "day": "16",
@@ -2295,7 +2866,10 @@ export const events = [
     "title": "Round robin 8",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T18:05:00.000Z",
+    "endTimestamp": "2026-02-16T21:05:00.000Z"
   },
   {
     "day": "16",
@@ -2307,7 +2881,10 @@ export const events = [
     "title": "Freeski big air final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T18:30:00.000Z",
+    "endTimestamp": "2026-02-16T20:05:00.000Z"
   },
   {
     "day": "16",
@@ -2319,7 +2896,10 @@ export const events = [
     "title": "Pairs free skating",
     "details": "",
     "gender": "",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T19:00:00.000Z",
+    "endTimestamp": "2026-02-16T22:10:00.000Z"
   },
   {
     "day": "16",
@@ -2331,7 +2911,10 @@ export const events = [
     "title": "Semi-finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-15T23:00:00.000Z",
+    "startTimestamp": "2026-02-16T20:10:00.000Z",
+    "endTimestamp": "2026-02-16T22:40:00.000Z"
   },
   {
     "day": "17",
@@ -2343,7 +2926,10 @@ export const events = [
     "title": "Round robin 9",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T08:05:00.000Z",
+    "endTimestamp": "2026-02-17T11:05:00.000Z"
   },
   {
     "day": "17",
@@ -2355,7 +2941,10 @@ export const events = [
     "title": "Individual Gundersen large hill ski jumping",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T09:00:00.000Z",
+    "endTimestamp": "2026-02-17T09:45:00.000Z"
   },
   {
     "day": "17",
@@ -2367,7 +2956,10 @@ export const events = [
     "title": "Aerials qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T10:00:00.000Z",
+    "endTimestamp": "2026-02-17T11:15:00.000Z"
   },
   {
     "day": "17",
@@ -2379,7 +2971,10 @@ export const events = [
     "title": "Qualification playoffs",
     "details": "2 games",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T11:10:00.000Z",
+    "endTimestamp": "2026-02-17T13:40:00.000Z"
   },
   {
     "day": "17",
@@ -2391,7 +2986,10 @@ export const events = [
     "title": "Snowboard slopestyle final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T12:00:00.000Z",
+    "endTimestamp": "2026-02-17T13:50:00.000Z"
   },
   {
     "day": "17",
@@ -2403,7 +3001,10 @@ export const events = [
     "title": "Aerials qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T12:30:00.000Z",
+    "endTimestamp": "2026-02-17T13:45:00.000Z"
   },
   {
     "day": "17",
@@ -2415,7 +3016,10 @@ export const events = [
     "title": "Individual Gundersen large hill 10km",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T12:45:00.000Z",
+    "endTimestamp": "2026-02-17T13:35:00.000Z"
   },
   {
     "day": "17",
@@ -2427,7 +3031,10 @@ export const events = [
     "title": "Round robin 9",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T13:05:00.000Z",
+    "endTimestamp": "2026-02-17T16:05:00.000Z"
   },
   {
     "day": "17",
@@ -2439,7 +3046,10 @@ export const events = [
     "title": "Team pursuit finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T13:30:00.000Z",
+    "endTimestamp": "2026-02-17T15:00:00.000Z"
   },
   {
     "day": "17",
@@ -2451,7 +3061,10 @@ export const events = [
     "title": "4x7.5km relay",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T13:30:00.000Z",
+    "endTimestamp": "2026-02-17T15:10:00.000Z"
   },
   {
     "day": "17",
@@ -2463,7 +3076,10 @@ export const events = [
     "title": "Team pursuit finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T15:00:00.000Z",
+    "endTimestamp": "2026-02-17T16:25:00.000Z"
   },
   {
     "day": "17",
@@ -2475,7 +3091,10 @@ export const events = [
     "title": "Qualification playoffs",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T15:40:00.000Z",
+    "endTimestamp": "2026-02-17T18:10:00.000Z"
   },
   {
     "day": "17",
@@ -2487,7 +3106,10 @@ export const events = [
     "title": "Singles short program",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T17:45:00.000Z",
+    "endTimestamp": "2026-02-17T22:00:00.000Z"
   },
   {
     "day": "17",
@@ -2499,7 +3121,10 @@ export const events = [
     "title": "Two-man heats 3 and 4",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T18:00:00.000Z",
+    "endTimestamp": "2026-02-17T21:10:00.000Z"
   },
   {
     "day": "17",
@@ -2511,7 +3136,10 @@ export const events = [
     "title": "Round robin 10",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T18:05:00.000Z",
+    "endTimestamp": "2026-02-17T21:05:00.000Z"
   },
   {
     "day": "17",
@@ -2523,7 +3151,10 @@ export const events = [
     "title": "Freeski big air final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T18:30:00.000Z",
+    "endTimestamp": "2026-02-17T20:05:00.000Z"
   },
   {
     "day": "17",
@@ -2535,7 +3166,10 @@ export const events = [
     "title": "Qualification playoffs",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-16T23:00:00.000Z",
+    "startTimestamp": "2026-02-17T20:10:00.000Z",
+    "endTimestamp": "2026-02-17T22:40:00.000Z"
   },
   {
     "day": "18",
@@ -2547,7 +3181,10 @@ export const events = [
     "title": "Round robin 10",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T08:05:00.000Z",
+    "endTimestamp": "2026-02-18T11:05:00.000Z"
   },
   {
     "day": "18",
@@ -2559,7 +3196,10 @@ export const events = [
     "title": "Team sprint free qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T08:45:00.000Z",
+    "endTimestamp": "2026-02-18T09:15:00.000Z"
   },
   {
     "day": "18",
@@ -2571,7 +3211,10 @@ export const events = [
     "title": "Slalom run 1",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T09:00:00.000Z",
+    "endTimestamp": "2026-02-18T11:00:00.000Z"
   },
   {
     "day": "18",
@@ -2583,7 +3226,10 @@ export const events = [
     "title": "Team sprint free qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T09:15:00.000Z",
+    "endTimestamp": "2026-02-18T09:45:00.000Z"
   },
   {
     "day": "18",
@@ -2595,7 +3241,10 @@ export const events = [
     "title": "Aerials final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T10:30:00.000Z",
+    "endTimestamp": "2026-02-18T12:05:00.000Z"
   },
   {
     "day": "18",
@@ -2607,7 +3256,10 @@ export const events = [
     "title": "Team sprint free finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T10:45:00.000Z",
+    "endTimestamp": "2026-02-18T11:30:00.000Z"
   },
   {
     "day": "18",
@@ -2619,7 +3271,10 @@ export const events = [
     "title": "Quarter-finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T11:10:00.000Z",
+    "endTimestamp": "2026-02-18T13:40:00.000Z"
   },
   {
     "day": "18",
@@ -2631,7 +3286,10 @@ export const events = [
     "title": "Team sprint free finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T11:30:00.000Z",
+    "endTimestamp": "2026-02-18T12:15:00.000Z"
   },
   {
     "day": "18",
@@ -2643,7 +3301,10 @@ export const events = [
     "title": "Snowboard slopestyle final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T11:30:00.000Z",
+    "endTimestamp": "2026-02-18T13:20:00.000Z"
   },
   {
     "day": "18",
@@ -2655,7 +3316,10 @@ export const events = [
     "title": "Slalom run 2",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T12:30:00.000Z",
+    "endTimestamp": "2026-02-18T14:20:00.000Z"
   },
   {
     "day": "18",
@@ -2667,7 +3331,10 @@ export const events = [
     "title": "Round robin 11",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T13:05:00.000Z",
+    "endTimestamp": "2026-02-18T16:05:00.000Z"
   },
   {
     "day": "18",
@@ -2679,7 +3346,10 @@ export const events = [
     "title": "Quarter-finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T13:10:00.000Z",
+    "endTimestamp": "2026-02-18T15:40:00.000Z"
   },
   {
     "day": "18",
@@ -2691,7 +3361,10 @@ export const events = [
     "title": "4x6km relay",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T13:45:00.000Z",
+    "endTimestamp": "2026-02-18T15:20:00.000Z"
   },
   {
     "day": "18",
@@ -2703,7 +3376,10 @@ export const events = [
     "title": "Quarter-finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T15:40:00.000Z",
+    "endTimestamp": "2026-02-18T18:10:00.000Z"
   },
   {
     "day": "18",
@@ -2715,7 +3391,10 @@ export const events = [
     "title": "Round robin 11",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T18:05:00.000Z",
+    "endTimestamp": "2026-02-18T21:05:00.000Z"
   },
   {
     "day": "18",
@@ -2727,7 +3406,10 @@ export const events = [
     "title": "500m quarter-finals, semi-finals, finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T19:15:00.000Z",
+    "endTimestamp": "2026-02-18T21:05:00.000Z"
   },
   {
     "day": "18",
@@ -2739,7 +3421,10 @@ export const events = [
     "title": "3000m relay",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T19:15:00.000Z",
+    "endTimestamp": "2026-02-18T21:05:00.000Z"
   },
   {
     "day": "18",
@@ -2751,7 +3436,10 @@ export const events = [
     "title": "Quarter-finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-17T23:00:00.000Z",
+    "startTimestamp": "2026-02-18T20:10:00.000Z",
+    "endTimestamp": "2026-02-18T22:40:00.000Z"
   },
   {
     "day": "19",
@@ -2763,7 +3451,10 @@ export const events = [
     "title": "Round robin 12",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T08:05:00.000Z",
+    "endTimestamp": "2026-02-19T11:05:00.000Z"
   },
   {
     "day": "19",
@@ -2775,7 +3466,10 @@ export const events = [
     "title": "Sprint heats",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T08:50:00.000Z",
+    "endTimestamp": "2026-02-19T09:30:00.000Z"
   },
   {
     "day": "19",
@@ -2787,7 +3481,10 @@ export const events = [
     "title": "Team sprint large hill",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T09:00:00.000Z",
+    "endTimestamp": "2026-02-19T09:50:00.000Z"
   },
   {
     "day": "19",
@@ -2799,7 +3496,10 @@ export const events = [
     "title": "Sprint heats",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T09:30:00.000Z",
+    "endTimestamp": "2026-02-19T10:10:00.000Z"
   },
   {
     "day": "19",
@@ -2811,7 +3511,10 @@ export const events = [
     "title": "Freeski halfpipe qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T09:30:00.000Z",
+    "endTimestamp": "2026-02-19T11:30:00.000Z"
   },
   {
     "day": "19",
@@ -2823,7 +3526,10 @@ export const events = [
     "title": "Aerials final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T10:30:00.000Z",
+    "endTimestamp": "2026-02-19T12:05:00.000Z"
   },
   {
     "day": "19",
@@ -2835,7 +3541,10 @@ export const events = [
     "title": "Sprint final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T11:55:00.000Z",
+    "endTimestamp": "2026-02-19T12:50:00.000Z"
   },
   {
     "day": "19",
@@ -2847,7 +3556,10 @@ export const events = [
     "title": "Sprint final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T12:50:00.000Z",
+    "endTimestamp": "2026-02-19T13:45:00.000Z"
   },
   {
     "day": "19",
@@ -2859,7 +3571,10 @@ export const events = [
     "title": "Team sprint 2x7.5km",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T13:00:00.000Z",
+    "endTimestamp": "2026-02-19T14:00:00.000Z"
   },
   {
     "day": "19",
@@ -2871,7 +3586,10 @@ export const events = [
     "title": "Round robin 12",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T13:05:00.000Z",
+    "endTimestamp": "2026-02-19T16:05:00.000Z"
   },
   {
     "day": "19",
@@ -2883,7 +3601,10 @@ export const events = [
     "title": "Bronze medal final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T13:40:00.000Z",
+    "endTimestamp": "2026-02-19T16:10:00.000Z"
   },
   {
     "day": "19",
@@ -2895,7 +3616,10 @@ export const events = [
     "title": "1500m",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T15:30:00.000Z",
+    "endTimestamp": "2026-02-19T17:10:00.000Z"
   },
   {
     "day": "19",
@@ -2907,7 +3631,10 @@ export const events = [
     "title": "Singles free skating",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T18:00:00.000Z",
+    "endTimestamp": "2026-02-19T22:15:00.000Z"
   },
   {
     "day": "19",
@@ -2919,7 +3646,10 @@ export const events = [
     "title": "Semi-finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T18:05:00.000Z",
+    "endTimestamp": "2026-02-19T21:05:00.000Z"
   },
   {
     "day": "19",
@@ -2931,7 +3661,10 @@ export const events = [
     "title": "Gold medal final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T18:10:00.000Z",
+    "endTimestamp": "2026-02-19T21:10:00.000Z"
   },
   {
     "day": "19",
@@ -2943,7 +3676,10 @@ export const events = [
     "title": "Freeski halfpipe qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-18T23:00:00.000Z",
+    "startTimestamp": "2026-02-19T18:30:00.000Z",
+    "endTimestamp": "2026-02-19T20:30:00.000Z"
   },
   {
     "day": "20",
@@ -2955,7 +3691,10 @@ export const events = [
     "title": "Ski cross qualification",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T09:00:00.000Z",
+    "endTimestamp": "2026-02-20T10:30:00.000Z"
   },
   {
     "day": "20",
@@ -2967,7 +3706,10 @@ export const events = [
     "title": "Ski cross finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T11:00:00.000Z",
+    "endTimestamp": "2026-02-20T12:40:00.000Z"
   },
   {
     "day": "20",
@@ -2979,7 +3721,10 @@ export const events = [
     "title": "Semi-finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T13:05:00.000Z",
+    "endTimestamp": "2026-02-20T16:05:00.000Z"
   },
   {
     "day": "20",
@@ -2991,7 +3736,10 @@ export const events = [
     "title": "15km mass start",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T13:15:00.000Z",
+    "endTimestamp": "2026-02-20T14:20:00.000Z"
   },
   {
     "day": "20",
@@ -3003,7 +3751,10 @@ export const events = [
     "title": "1500m",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T15:30:00.000Z",
+    "endTimestamp": "2026-02-20T17:10:00.000Z"
   },
   {
     "day": "20",
@@ -3015,7 +3766,10 @@ export const events = [
     "title": "Semi-finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T15:40:00.000Z",
+    "endTimestamp": "2026-02-20T18:10:00.000Z"
   },
   {
     "day": "20",
@@ -3027,7 +3781,10 @@ export const events = [
     "title": "Two-woman heats 1 and 2",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T17:00:00.000Z",
+    "endTimestamp": "2026-02-20T19:45:00.000Z"
   },
   {
     "day": "20",
@@ -3039,7 +3796,10 @@ export const events = [
     "title": "Bronze medal match",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T18:05:00.000Z",
+    "endTimestamp": "2026-02-20T21:05:00.000Z"
   },
   {
     "day": "20",
@@ -3051,7 +3811,10 @@ export const events = [
     "title": "Freeski halfpipe final",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T18:30:00.000Z",
+    "endTimestamp": "2026-02-20T20:20:00.000Z"
   },
   {
     "day": "20",
@@ -3063,7 +3826,10 @@ export const events = [
     "title": "1500m quarter-finals, semi-finals, finals",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T19:15:00.000Z",
+    "endTimestamp": "2026-02-20T21:40:00.000Z"
   },
   {
     "day": "20",
@@ -3075,7 +3841,10 @@ export const events = [
     "title": "5000m relay finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T19:15:00.000Z",
+    "endTimestamp": "2026-02-20T21:40:00.000Z"
   },
   {
     "day": "20",
@@ -3087,7 +3856,10 @@ export const events = [
     "title": "Semi-finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-19T23:00:00.000Z",
+    "startTimestamp": "2026-02-20T20:10:00.000Z",
+    "endTimestamp": "2026-02-20T22:40:00.000Z"
   },
   {
     "day": "21",
@@ -3099,7 +3871,10 @@ export const events = [
     "title": "Ski cross qualification",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T09:00:00.000Z",
+    "endTimestamp": "2026-02-21T10:30:00.000Z"
   },
   {
     "day": "21",
@@ -3111,7 +3886,10 @@ export const events = [
     "title": "Four-man heats 1 and 2",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T09:00:00.000Z",
+    "endTimestamp": "2026-02-21T12:00:00.000Z"
   },
   {
     "day": "21",
@@ -3123,7 +3901,10 @@ export const events = [
     "title": "Team aerials final",
     "details": "",
     "gender": "Mixed",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T09:45:00.000Z",
+    "endTimestamp": "2026-02-21T11:35:00.000Z"
   },
   {
     "day": "21",
@@ -3135,7 +3916,10 @@ export const events = [
     "title": "50km mass start classic",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T10:00:00.000Z",
+    "endTimestamp": "2026-02-21T13:05:00.000Z"
   },
   {
     "day": "21",
@@ -3147,7 +3931,10 @@ export const events = [
     "title": "Ski cross finals",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T11:00:00.000Z",
+    "endTimestamp": "2026-02-21T12:40:00.000Z"
   },
   {
     "day": "21",
@@ -3159,7 +3946,10 @@ export const events = [
     "title": "Relay finals",
     "details": "",
     "gender": "Mixed",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T12:30:00.000Z",
+    "endTimestamp": "2026-02-21T13:50:00.000Z"
   },
   {
     "day": "21",
@@ -3171,7 +3961,10 @@ export const events = [
     "title": "Bronze medal match",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T13:05:00.000Z",
+    "endTimestamp": "2026-02-21T16:05:00.000Z"
   },
   {
     "day": "21",
@@ -3183,7 +3976,10 @@ export const events = [
     "title": "12.5km mass start",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T13:15:00.000Z",
+    "endTimestamp": "2026-02-21T14:15:00.000Z"
   },
   {
     "day": "21",
@@ -3195,7 +3991,10 @@ export const events = [
     "title": "Mass start",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T14:00:00.000Z",
+    "endTimestamp": "2026-02-21T15:30:00.000Z"
   },
   {
     "day": "21",
@@ -3207,7 +4006,10 @@ export const events = [
     "title": "Mass start",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T15:30:00.000Z",
+    "endTimestamp": "2026-02-21T17:00:00.000Z"
   },
   {
     "day": "21",
@@ -3219,7 +4021,10 @@ export const events = [
     "title": "Two-woman heats 3 and 4",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T18:00:00.000Z",
+    "endTimestamp": "2026-02-21T21:10:00.000Z"
   },
   {
     "day": "21",
@@ -3231,7 +4036,10 @@ export const events = [
     "title": "Gold medal match",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T18:05:00.000Z",
+    "endTimestamp": "2026-02-21T21:25:00.000Z"
   },
   {
     "day": "21",
@@ -3243,7 +4051,10 @@ export const events = [
     "title": "Freeski halfpipe final",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T18:30:00.000Z",
+    "endTimestamp": "2026-02-21T20:20:00.000Z"
   },
   {
     "day": "21",
@@ -3255,7 +4066,10 @@ export const events = [
     "title": "Exhibition gala",
     "details": "",
     "gender": "",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T19:00:00.000Z",
+    "endTimestamp": "2026-02-21T21:30:00.000Z"
   },
   {
     "day": "21",
@@ -3267,7 +4081,10 @@ export const events = [
     "title": "Bronze medal match",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-20T23:00:00.000Z",
+    "startTimestamp": "2026-02-21T19:40:00.000Z",
+    "endTimestamp": "2026-02-21T22:40:00.000Z"
   },
   {
     "day": "22",
@@ -3279,7 +4096,10 @@ export const events = [
     "title": "Four-man heats 3 and 4",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-21T23:00:00.000Z",
+    "startTimestamp": "2026-02-22T09:00:00.000Z",
+    "endTimestamp": "2026-02-22T12:20:00.000Z"
   },
   {
     "day": "22",
@@ -3291,7 +4111,10 @@ export const events = [
     "title": "50km mass start classic",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-21T23:00:00.000Z",
+    "startTimestamp": "2026-02-22T09:00:00.000Z",
+    "endTimestamp": "2026-02-22T12:35:00.000Z"
   },
   {
     "day": "22",
@@ -3303,7 +4126,10 @@ export const events = [
     "title": "Gold medal match",
     "details": "",
     "gender": "Women",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-21T23:00:00.000Z",
+    "startTimestamp": "2026-02-22T10:05:00.000Z",
+    "endTimestamp": "2026-02-22T13:25:00.000Z"
   },
   {
     "day": "22",
@@ -3315,7 +4141,10 @@ export const events = [
     "title": "Gold medal match",
     "details": "",
     "gender": "Men",
-    "isMedalEvent": true
+    "isMedalEvent": true,
+    "dayTimestamp": "2026-02-21T23:00:00.000Z",
+    "startTimestamp": "2026-02-22T12:40:00.000Z",
+    "endTimestamp": "2026-02-22T15:40:00.000Z"
   },
   {
     "day": "22",
@@ -3327,6 +4156,9 @@ export const events = [
     "title": "",
     "details": "",
     "gender": "",
-    "isMedalEvent": false
+    "isMedalEvent": false,
+    "dayTimestamp": "2026-02-21T23:00:00.000Z",
+    "startTimestamp": "2026-02-22T19:00:00.000Z",
+    "endTimestamp": "2026-02-22T21:00:00.000Z"
   }
-]
+];

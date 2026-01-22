@@ -43,19 +43,16 @@ export default function Home() {
 
   return (
     <div>
-      <h1>Olympische Spelen 2026</h1>
-      <nav>
-        <ol>
-          {eventDays.map((eventDay, idx) => <EventDay key={idx} {...{ eventDay }} />)}
-          {/* {sports.map((sport) => (
+      <ol>
+        {eventDays.map((eventDay, idx) => <EventDay key={idx} {...{ eventDay }} />)}
+        {/* {sports.map((sport) => (
             <li key={sport.id}>
               <Link to={`/sport/${sport.id}`}>
                 Bekijk {sport.name}
               </Link>
             </li>
           ))} */}
-        </ol>
-      </nav>
+      </ol>
     </div>
   );
 }
@@ -70,6 +67,7 @@ function getEventDays(events: EventData[]): EventDayType[] {
       // Voeg een nieuwe dag toe als deze nog niet bestaat
       acc.push({
         day: currEvent.day,
+        dayTimestamp: currEvent.dayTimestamp,
         events: [currEvent]
       });
     }
