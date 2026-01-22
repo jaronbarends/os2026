@@ -2280,7 +2280,7 @@ export const events = [
     "sport": "Short track speed skating",
     "title": "1500m quarter-finals, semi-finals",
     "details": "",
-    "gender": "finals (GM)",
+    "gender": "finals",
     "isMedalEvent": false,
     "dayTimestamp": "2026-02-13T23:00:00.000Z",
     "startTimestamp": "2026-02-14T19:15:00.000Z",
@@ -4162,3 +4162,14 @@ export const events = [
     "endTimestamp": "2026-02-22T21:00:00.000Z"
   }
 ];
+
+export function getAllSports() {
+  const allSports: string[] = [];
+  events.forEach(event => {
+    if (!allSports.includes(event.sport)) {
+      allSports.push(event.sport);
+    }
+  })
+  allSports.sort();
+  return allSports;
+}

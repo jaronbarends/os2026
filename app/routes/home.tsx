@@ -1,7 +1,8 @@
 import type { Route } from "./+types/home";
-import { Link } from "react-router";
-import { events, type Event as EventData, type EventDay as EventDayType } from "~/data/schedule";
+import { events, getAllSports, type Event as EventData, type EventDay as EventDayType } from "~/data/schedule";
 import EventDay from "~/components/EventDay";
+import SportsSelector from '~/components/SportsSelector';
+import { useSearchParams } from 'react-router';
 
 export function meta({ }: Route.MetaArgs) {
   return [
@@ -11,12 +12,9 @@ export function meta({ }: Route.MetaArgs) {
 }
 
 export default function Home() {
-  const sports = [
-    { id: "atletiek", name: "Atletiek" },
-    { id: "zwemmen", name: "Zwemmen" }
-  ];
-
-  const sportsToShow: string[] = [
+  const [searchParams, setSearchParams] = useSearchParams();
+  const currSport = searchParams.get('sport') ?? '';
+  const favoriteSports: string[] = [
     // "Curling",
     // "Ice hockey",
     // "Snowboard",
@@ -36,6 +34,12 @@ export default function Home() {
     // "Ski mountaineering",
     // "Closing Ceremony"
   ];
+  const sportsToShow = currSport
+    ? currSport === 'all'
+      ? getAllSports()
+      : [currSport]
+    : favoriteSports
+
 
   const eventsToShow = events.filter(event => sportsToShow.includes(event.sport));
   const eventDays = getEventDays(eventsToShow);
@@ -43,6 +47,7 @@ export default function Home() {
 
   return (
     <div>
+      <SportsSelector />
       <ol>
         {eventDays.map((eventDay, idx) => <EventDay key={idx} {...{ eventDay }} />)}
         {/* {sports.map((sport) => (
