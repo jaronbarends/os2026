@@ -35,6 +35,10 @@
   line-height: 1.25;
 }
 
+.weekday {
+  font-weight: var(--font-weight-semibold);
+}
+
 .time {
   font-weight: var(--font-weight-semibold);
 }

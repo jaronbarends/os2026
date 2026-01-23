@@ -1,0 +1,21 @@
+.component {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  grid-template-areas: 'icon select';
+  gap: var(--size-8);
+  margin: calc(-1 * var(--padding-main));
+  margin-bottom: var(--padding-main);
+  padding-inline: calc(var(--size-8) + var(--padding-main));
+  padding-block: var(--size-8);
+  background-color: var(--color-green-900);
+}
+
+.select {
+  grid-area: select;
+  border: none;
+  padding: var(--size-8);
+  background-color: transparent;
+  font: inherit;
+  font-size: var(--font-size-18);
+  color: var(--color-green-400);
+}

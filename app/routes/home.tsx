@@ -40,27 +40,32 @@ export default function Home() {
       : [currSport]
     : favoriteSports
 
-
   const eventsToShow = events.filter(event => sportsToShow.includes(event.sport));
   const eventDays = getEventDays(eventsToShow);
+  const isSingleSport = sportsToShow.length === 1;
 
   return (
     <div>
-      <SportsSelector />
+      <SportsSelector {...{ isSingleSport }} />
       <ol>
-        {eventDays.map((eventDay, idx) => <EventDay key={idx} isSingleSport={sportsToShow.length === 1} {...{ eventDay }} />)}
+        {eventDays.map((eventDay, idx) => <EventDay key={idx} {...{ eventDay, isSingleSport }} />)}
       </ol>
     </div>
   );
 }
 
 function getEventDays(events: EventData[]): EventDayType[] {
-  const eventDays = events.reduce<EventDayType[]>((acc, currEvent) => {
-    const existingDay = acc.find(d => d.day === currEvent.day);
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  const todayTimestamp = today.getTime();
 
-    if (existingDay) {
-      existingDay.events.push(currEvent);
-    } else {
+  const eventDays = events.reduce<EventDayType[]>((acc, currEvent) => {
+    const dayAlreadyExists = acc.find(d => d.day === currEvent.day);
+    const dayTimestamp = new Date(currEvent.dayTimestamp).getTime();
+
+    if (dayAlreadyExists) {
+      dayAlreadyExists.events.push(currEvent);
+    } else if (dayTimestamp >= todayTimestamp) {
       // Voeg een nieuwe dag toe als deze nog niet bestaat
       acc.push({
         day: currEvent.day,
