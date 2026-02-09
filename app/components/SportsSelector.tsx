@@ -16,8 +16,8 @@ export default function SportsSelector({ isSingleSport }: { isSingleSport: boole
         <SportIcon sport={currSport} />
       )}
       <select value={currSport} className={styles.select} onChange={handleChange}>
-        <option value=''>Default sports</option>
-        <option value='all'>All sports</option>
+        <option value='default'>Default sports</option>
+        <option value=''>All sports</option>
         {allSports.map((sport, idx) => (
           <option key={idx} value={sport}>{sport}</option>
         ))}

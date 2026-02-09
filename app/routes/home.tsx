@@ -35,10 +35,10 @@ export default function Home() {
     // "Closing Ceremony"
   ];
   const sportsToShow = currSport
-    ? currSport === 'all'
-      ? getAllSports()
+    ? currSport === 'default'
+      ? favoriteSports
       : [currSport]
-    : favoriteSports
+    : getAllSports()
 
   const eventsToShow = events.filter(event => sportsToShow.includes(event.sport));
   const eventDays = getEventDays(eventsToShow);
